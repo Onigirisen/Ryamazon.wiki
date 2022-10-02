@@ -69,25 +69,25 @@
                   id: 1,
                   user_id: 2,
                   product_id: 3,
-                  quantity: 70
+                  num_of_items: 5
                 },
                 2: {
                   id: 2,
                   user_id: 3,
                   product_id: 3,
-                  quantity: 100
+                  num_of_items: 10
                 },
                 3: {
                    id: 3,
                    user_id: 5,
                    product_id: 3,
-                    
+                   num_of_items: 15
                 }
-             }
-  },
+         }
+    },
     ui: {
-      loading: true/false,
-      modal: true/false
+      loading: [true, false],
+      modal: [true, false]
     },
     errors: {
       login: ["Incorrect Login Credentials"],
