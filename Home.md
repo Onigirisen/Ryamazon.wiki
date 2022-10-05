@@ -2,7 +2,7 @@ Welcome to the Ryamazon wiki!
 
 # [Ryamazon](https://www.amazon.com/)
 
-- [MVP list](mvp-list)
+- [MVP List](mvp-list)
 - [Schema](schema)
 - [Sample State](sample-state)
 - [Frontend Routes and Components](frontend-routes)
