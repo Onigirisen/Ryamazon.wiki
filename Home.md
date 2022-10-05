@@ -5,5 +5,5 @@ Welcome to the Ryamazon wiki!
 - [MVP list](mvp-list)
 - [Schema](schema)
 - [Sample State](sample-state)
-- [Frontend Routes](frontend-routes)
+- [Frontend Routes and Components](frontend-routes)
 - [Backend Routes](backend-routes)
