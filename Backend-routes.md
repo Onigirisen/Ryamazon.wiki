@@ -1,23 +1,28 @@
 ## HTML
 - ```GET /``` - ```StaticPagesController#root```
 ## API Endpoints
-```users```
-   - ```GET /api/users``` - returns the user information of displayed listing and for the User Search feature
+### ```users```
+   - ```GET /api/users``` - returns the current user information 
    - ```POST /api/users``` - sign up
-```session```
-   - ```POST /api/session``` - log in
-   - ```DELETE /api/session``` - log out
 
-```listings```
-   - ```GET /api/listings``` - returns relevant listings(filtered by data/params)
-   - ```GET /api/listings/:id``` - returns listing
-   - ```POST /api/listings``` - creates a listing
-   - ```PATCH /api/listings/:id``` - edit a listing
-   - ```DELETE /api/listings/:id``` - remove a listing
+### ```session```
+   - ```POST /api/session``` - Sign in
+   - ```DELETE /api/session``` - Sign out
 
-```reviews```
-   - ```Get /api/reviews``` - return reviews for a listing
-   - ```POST /api/reviews``` - create review
-   - ```PATCH /api/reviews/:id``` - update review
-   - ```DELETE /api/reviews/:id``` - delete review
+### ```cart```
+   - ```GET /api/cart/:id``` - returns users cart
+   - ```POST /api/cart``` - creates an item to cart
+   - ```PATCH /api/cart/:id``` - edit an item in cart
+   - ```DELETE /api/cart/:id``` - remove an in cart
+
+### ```category```
+   - ```GET /api/category/:id``` - returns a specific category
+
+### ```products```
+   - ```GET /api/products/:id``` - returns a specific product
+
+### ```reviews```
+   - ```POST /api/reviews``` - create a review
+   - ```PATCH /api/reviews/:id``` - update a review
+   - ```DELETE /api/reviews/:id``` - delete a review
 
