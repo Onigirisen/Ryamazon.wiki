@@ -20,6 +20,7 @@
    - ```GET /api/category/:id``` - returns a specific category
 
 ### ```products```
+   - ```GET /api/products``` - returns all products
    - ```GET /api/products/:id``` - returns a specific product
 
 ### ```reviews```
