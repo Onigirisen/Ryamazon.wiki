@@ -15,19 +15,20 @@ Ryamazon is an Amazon website clone. In Ryamazon users will be able to create ac
 - Users can view the all of the products listed on the website.
 - Users will be able to view a specific product in its own product page.
 
-### 4. Searching for a Product (10/12/2022, 2 days)
-
-- Users can search for a product based on categories.
-
-### 5. Shopping Cart (10/14/2022, 1 day)
+### 4. Shopping Cart (10/14/2022, 1 day)
 
 - Users can add an item to the shopping cart.
 - Users can remove an item from the shopping cart.
 - Users can check-out items in their cart.
 
-### 6. View/Leave Reviews (10/16/2022, 2 days)
+### 5. View/Leave Reviews (10/16/2022, 2 days)
 
 - Users can view reviews left by other customers.
 - Users can leave reviews.
+
+### 6. Searching for a Product (10/12/2022, 2 days)
+
+- Users can search for a product based on categories.
+
 
 ### 7. Production README (10/16/2022, 0.5 days)
