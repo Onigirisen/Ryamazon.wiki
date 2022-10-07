@@ -1,6 +1,7 @@
 Welcome to the Ryamazon wiki!
+# Ryamazon Design Docs
 
-# [Ryamazon](https://www.amazon.com/)
+## [Ryamazon live link](https://www.amazon.com/)
 
 - [MVP List](mvp-list)
 - [Schema](schema)
