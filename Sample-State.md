@@ -45,8 +45,8 @@
     reviews:{
                 1: {
                   id: 1,
-                  author_id: 2,
-                  product_id: 1,
+                  authorId: 2,
+                  productId: 1,
                   body: '',
                   rating: 2
                 },
