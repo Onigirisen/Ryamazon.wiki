@@ -7,8 +7,10 @@
    - ```SessionForm```
 - ```/cart```
    - ```CartIndex```
+      - ```CartIndexItem```
 - ```/products```
    - ```ProductIndex```
+      - ```ProductIndexItem```
 - ```/products/:id```
     - ```ProductsShow```
 - ```/reviews/new```
