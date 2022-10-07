@@ -25,21 +25,21 @@
                   name: '',
                   description: '',
                   category: '',
-                  price: float#
+                  price: 15.95
                 },
                 2:{
                   id: 2,
                   name: '',
                   description: '',
                   category: '',
-                  price: float#
+                  price: 1099.99
                 },
                 3:{
                   id: 3,
                   name: '',
                   description: '',
                   category: '',
-                  price: float#
+                  price: 10.99
                 }
             },
     reviews:{
@@ -52,15 +52,15 @@
                 },
                 2: {
                   id: 2,
-                  author_id: 3,
-                  product_id: 2,
+                  authorId: 3,
+                  productId: 2,
                   body: '',
                   rating: 3
                 },
                 3: {
                   id: 3,
-                  author_id: 1,
-                  product_id: 3,
+                  authorId: 1,
+                  productId: 3,
                   body: '',
                   rating: 4
                 }
@@ -68,27 +68,27 @@
     cart:{
                 1: {
                   id: 1,
-                  user_id: 2,
-                  product_id: 3,
-                  number_of_items: 5
+                  userId: 2,
+                  productId: 3,
+                  numberOfItems: 5
                 },
                 2: {
                   id: 2,
-                  user_id: 3,
-                  product_id: 3,
-                  number_of_items: 10
+                  userId: 3,
+                  productId: 3,
+                  numberOfItems: 10
                 },
                 3: {
                    id: 3,
-                   user_id: 5,
-                   product_id: 3,
-                   number_of_items: 15
+                   userId: 5,
+                   productId: 3,
+                   numberOfItems: 15
                 }
          }
     },
     ui: {
-      loading: [true, false],
-      modal: [true, false]
+      loading: true,
+      modal: false
     },
     errors: {
       login: ["Incorrect Login Credentials"],
