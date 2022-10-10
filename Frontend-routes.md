@@ -2,9 +2,9 @@
 - ```/```
    - ```Splash```
 - ```/login```
-   - ```SessionForm```
+   - ```LoginForm```
 - ```/signup```
-   - ```SessionForm```
+   - ```SignUpForm```
 - ```/cart```
    - ```CartIndex```
       - ```CartIndexItem```
