@@ -25,7 +25,7 @@
 | `id`         |  integer  | not null, primary key          |
 | `name`       |  text     | not null                       |
 | `price`      |  float    | not null                       |
-| `description`|  body     | not null                       |
+| `description`|  text     | not null                       |
 | `category`   |  string   | not null, indexed              |
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
