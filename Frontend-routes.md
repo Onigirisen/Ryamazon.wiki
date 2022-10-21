@@ -1,6 +1,6 @@
 # Frontend Routes
 - ```/```
-   - ```Splash```
+   - ```LandingPage```
 - ```/login```
    - ```LoginForm```
 - ```/signup```
@@ -12,7 +12,7 @@
    - ```ProductIndex```
       - ```ProductIndexItem```
 - ```/products/:id```
-    - ```ProductsShow```
+    - ```ProductShow```
 - ```/reviews/new```
     - ```ReviewsForm```
 - ```/reviews/:productId/edit```
